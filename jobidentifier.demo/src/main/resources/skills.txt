@@ -1,0 +1,25 @@
+Java
+Spring
+Spring Boot
+Hibernate
+SQL
+MySQL
+PostgreSQL
+Docker
+Kubernetes
+AWS
+REST
+Microservices
+React
+JavaScript
+HTML
+CSS
+Python
+Machine Learning
+Artificial Intelligence
+AI
+ML
+Data Science
+NLP
+Git
+Linux
